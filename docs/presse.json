@@ -64,7 +64,32 @@
     "profil": null
    },
    "lu_le": "2026-11-27"
+  },
+  "558825": {
+   "resume": "Excelsior (13e) reçoit Telstar (16e, place de barragiste). Excelsior a gagné à Feyenoord mais perdu 0-9 contre Twente à domicile ; Telstar est en difficulté en déplacement.",
+   "alerte": null,
+   "dom": {
+    "absents": [],
+    "compo": "Probable (4-3-3) : Van Gassel ; Meissen, Widell, Bos, Plug ; Yegoian, Naujoks, Hartjes ; Sliti, Domínguez, Thorsteinsson.",
+    "infos": [
+     "Entraîneur : Ruben den Uil.",
+     "Victoire 3-2 à Feyenoord au dernier match, mais deux défaites à domicile de suite (dont 0-9 contre Twente)."
+    ]
+   },
+   "ext": {
+    "absents": [
+     "R. Oudsten (milieu, incertain, source contradictoire)",
+     "J. Seedorf (attaquant, incertain, source contradictoire)"
+    ],
+    "compo": "Probable (4-2-3-1) : Koeman Jr. ; Peersman, Caschili, Soualhia, Valk ; Rossen, Ahmed ; Martha, Demircan, Owusu ; Brouwer.",
+    "infos": [
+     "Entraîneur : Henk Brugge, arrivé après le départ de Correia à Utrecht.",
+     "3 défaites sur les 5 derniers matchs, 1 seul point sur les 2 derniers déplacements."
+    ]
+   },
+   "arbitre": null,
+   "lu_le": "2026-11-28"
   }
  },
- "maj": "2026-11-27T17:14:10Z"
+ "maj": "2026-11-28T13:13:11Z"
 }
