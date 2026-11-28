@@ -89,7 +89,39 @@
    },
    "arbitre": null,
    "lu_le": "2026-11-28"
+  },
+  "558514": {
+   "resume": "La Lazio est leader, invaincue et a la meilleure défense, mais sans Taylor (blessé). Le Torino est 13e, en méforme, et on ne connaît aucun absent de son côté.",
+   "alerte": null,
+   "dom": {
+    "absents": [],
+    "compo": "3-5-2 probable : Perri ; Coco, Comuzzo, Cömert ; Vlasic, Mandragora, Cacciamani ; Adams, Simeone devant. Milieu pas fixé (Fortini/Fitz-Jim ou Aboukhlal/Gineitis).",
+    "infos": [
+     "13e avec 14 points, une seule victoire sur les 5 derniers matchs",
+     "Battu 1-0 à Naples lors de la dernière journée",
+     "Aucun blessé ou suspendu signalé dans la presse lue"
+    ]
+   },
+   "ext": {
+    "absents": [
+     "Taylor (blessure, petit œdème)",
+     "Sutalo (blessé, retour possible seulement en 2027)",
+     "Tavares (récupération, vise le derby du 13 décembre)",
+     "Marusic (en voie de guérison, attend le feu vert)"
+    ],
+    "compo": "4-3-3 probable : Mandas ; Floriani, Doekhi ou Leite, Provstgaard, Pedraza ; Frattesi, Belahyane, Dele-Bashiru ; Isaksen, Noslin, Zaccagni.",
+    "infos": [
+     "Leader avec 32 points, seule équipe invaincue, meilleure défense (9 buts encaissés)",
+     "Le capitaine Zaccagni revient dans le groupe",
+     "Vient de battre Lecce 3-0"
+    ]
+   },
+   "arbitre": {
+    "nom": "Chiffi",
+    "profil": null
+   },
+   "lu_le": "2026-11-28"
   }
  },
- "maj": "2026-11-28T13:13:11Z"
+ "maj": "2026-11-28T14:13:18Z"
 }
