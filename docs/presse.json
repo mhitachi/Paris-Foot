@@ -121,7 +121,39 @@
     "profil": null
    },
    "lu_le": "2026-11-28"
+  },
+  "559613": {
+   "resume": "Aucune info fiable et récente trouvée sur les absents ou la composition de ce match. Les recherches n'ont rien donné d'exploitable.",
+   "alerte": null,
+   "dom": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "ext": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "arbitre": null,
+   "lu_le": "2026-11-28"
+  },
+  "558819": {
+   "resume": "Aucune info fiable et récente trouvée sur les absents ou la composition de ce match. Les recherches n'ont rien donné d'exploitable.",
+   "alerte": null,
+   "dom": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "ext": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "arbitre": null,
+   "lu_le": "2026-11-28"
   }
  },
- "maj": "2026-11-28T14:13:18Z"
+ "maj": "2026-11-28T17:12:52Z"
 }
