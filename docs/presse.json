@@ -232,7 +232,55 @@
     "profil": null
    },
    "lu_le": "2026-11-29"
+  },
+  "558824": {
+   "resume": "Aucune info récente fiable trouvée dans la presse pour ce match. Pas de donnée sur les absents ni la composition.",
+   "alerte": null,
+   "dom": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "ext": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "arbitre": null,
+   "lu_le": "2026-11-29"
+  },
+  "560657": {
+   "resume": "Aucune info récente fiable trouvée dans la presse pour ce match. Pas de donnée sur les absents ni la composition.",
+   "alerte": null,
+   "dom": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "ext": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "arbitre": null,
+   "lu_le": "2026-11-29"
+  },
+  "560660": {
+   "resume": "Aucune info récente fiable trouvée dans la presse pour ce match. Pas de donnée sur les absents ni la composition.",
+   "alerte": null,
+   "dom": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "ext": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "arbitre": null,
+   "lu_le": "2026-11-29"
   }
  },
- "maj": "2026-11-29T10:14:15Z"
+ "maj": "2026-11-29T11:12:42Z"
 }
