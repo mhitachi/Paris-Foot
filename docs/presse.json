@@ -153,7 +153,46 @@
    },
    "arbitre": null,
    "lu_le": "2026-11-28"
+  },
+  "558517": {
+   "resume": "Match de bas de tableau : Udinese est dernier (6 points) et n'a pas gagné à domicile depuis le début de saison. La Fiorentina, juste au-dessus de la zone rouge, vient de perdre 3-0 à Monza et n'a plus ses deux défenseurs Pongracic et Viery.",
+   "alerte": "Davis (attaquant d'Udinese) est donné absent par plusieurs médias italiens, Zaniolo serait la pointe.",
+   "dom": {
+    "absents": [
+     "Davis (raison non précisée)",
+     "Bertola (raison non précisée)",
+     "Gueye (raison non précisée)",
+     "Ebosse (raison non précisée)",
+     "Palma et Piotrowski (doute)"
+    ],
+    "compo": "Probable 3-5-2 : Okoye ; Abankwah, Kabasele/Solet, Palma ; Vojvoda, Lovric, Karlstrom, Kamara ; Ekkelenkamp, Zaniolo. Les sources divergent.",
+    "infos": [
+     "Nouvel entraîneur Zanetti après le départ de Runjaic",
+     "Premier point de Zanetti à Bologne (nul)",
+     "Karlstrom est menacé de suspension (avertissements)",
+     "Cinq défaites à domicile d'affilée après le nul contre Côme"
+    ]
+   },
+   "ext": {
+    "absents": [
+     "Pongracic (raison non précisée)",
+     "Viery (raison non précisée)",
+     "Parisi (raison non précisée)"
+    ],
+    "compo": "Probable 4-3-3 : De Gea ; Jimenez, Dragusin, Ranieri, Joao Mario ; Ndour, Fagioli, Brescianini ; Mastantuono, Pellegrino, Njie.",
+    "infos": [
+     "Nouvel entraîneur Vanoli après le départ de Grosso",
+     "Défaite 3-0 à Monza au match précédent",
+     "Équipe mise au vert au Viola Park avant le match",
+     "Mastantuono attendu plus constant"
+    ]
+   },
+   "arbitre": {
+    "nom": "La Penna",
+    "profil": null
+   },
+   "lu_le": "2026-11-29"
   }
  },
- "maj": "2026-11-28T17:12:52Z"
+ "maj": "2026-11-29T09:14:13Z"
 }
