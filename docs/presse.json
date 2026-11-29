@@ -192,7 +192,47 @@
     "profil": null
    },
    "lu_le": "2026-11-29"
+  },
+  "564761": {
+   "resume": "Valencia (17e, 12 pts) n'a pas gagné à domicile cette saison et récupère Gayà et Danjuma. Osasuna (14e, 15 pts) perd son défenseur Catena (suspendu).",
+   "alerte": null,
+   "dom": {
+    "absents": [
+     "Jesús Vázquez (blessé)",
+     "Sergi Canós (blessé, fin de rééquilibrage)",
+     "Diego López (blessé)",
+     "Foulquier (doute, sources contradictoires)",
+     "Guido Rodríguez (petit doute musculaire, convoqué)"
+    ],
+    "compo": "Dimitrievski ; Gayà, Copete, Tárrega, Maffeo ou Arnau Martínez ; Guido, Pepelu, Guerra, Rioja ; Danjuma ou Raba, Sadiq (probable, avant les infos sur Guido)",
+    "infos": [
+     "Gayà revient de suspension",
+     "Danjuma revient après une absence pour raisons personnelles",
+     "Entraîneur Aguirre, pas encore de victoire à domicile",
+     "Sept matchs à Mestalla sans victoire"
+    ]
+   },
+   "ext": {
+    "absents": [
+     "Catena (suspendu)",
+     "Aitor Fernández (blessé)",
+     "Bretones (blessé)",
+     "Yeboah (blessé)"
+    ],
+    "compo": "Herrera ; Rosier, Boyomo, Herrando, Diego Rico ; Moi Gómez, Moncayola ; Barja ou Moro, Aimar Oroz, Rubén García ; Budimir (probable)",
+    "infos": [
+     "Oroz et Rosier ont surmonté leurs doutes physiques",
+     "Herrando remplace Catena",
+     "Budimir à un but de ses 100 buts",
+     "Dernière victoire à l'extérieur en août"
+    ]
+   },
+   "arbitre": {
+    "nom": "Javier Alberola (VAR : Javier Iglesias)",
+    "profil": null
+   },
+   "lu_le": "2026-11-29"
   }
  },
- "maj": "2026-11-29T09:14:13Z"
+ "maj": "2026-11-29T10:14:15Z"
 }
