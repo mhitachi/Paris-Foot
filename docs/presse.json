@@ -280,7 +280,52 @@
    },
    "arbitre": null,
    "lu_le": "2026-11-29"
+  },
+  "558510": {
+   "resume": "Le Milan (Amorim) vise une 4e victoire de suite mais a beaucoup d'absents, dont Modrić, Pavlović et Bartesaghi. Cagliari est en méforme (1 victoire, 5 défaites sur les 6 derniers matchs) ; les sources divergent sur les compos.",
+   "alerte": null,
+   "dom": {
+    "absents": [
+     "Liteta (indisponible)",
+     "Felici (indisponible)",
+     "Akarakiri (indisponible)",
+     "Sugamele (indisponible)",
+     "Mina (état à vérifier, sans doute sur le banc)",
+     "Deiola (menacé de suspension, joue)"
+    ],
+    "compo": "Probable : Caprile ; Zé Pedro, Kofler, J. Rodríguez, Obert ; Romano, Winks, Adopo ; Deiola, Maldini ; Mendy (ou défense à 3, selon les sources)",
+    "infos": [
+     "16 points, défaite 2-0 à Come, 4 défaites en 5 matchs de championnat",
+     "10 buts marqués, 12 encaissés en 12 matchs",
+     "Entraîneur : Fabio Pisacane"
+    ]
+   },
+   "ext": {
+    "absents": [
+     "Modrić (absent)",
+     "Pavlović (absent)",
+     "Bartesaghi (absent)",
+     "Gabbia (blessé)",
+     "Loftus-Cheek (blessé)",
+     "Saelemaekers (blessé)",
+     "Chukwueze (blessé)",
+     "Terracciano (blessé ou douteux)"
+    ],
+    "compo": "Probable : Maignan ; Gila, De Winter, Diawara (Tomori selon une source) ; Moreira, Musah, Jashari ; Rabiot, Pulisic ; Gonçalo Ramos. Hutchinson possible à droite.",
+    "infos": [
+     "27 points, 28 buts marqués et 14 encaissés en 12 matchs",
+     "3 victoires de suite (Inter, Genoa, Frosinone 5-1)",
+     "Gonçalo Ramos rétabli après un coup reçu jeudi en Ligue Europa",
+     "6 jeunes du Milan Futuro convoqués",
+     "Entraîneur : Rúben Amorim"
+    ]
+   },
+   "arbitre": {
+    "nom": "Marco Di Bello",
+    "profil": null
+   },
+   "lu_le": "2026-11-30"
   }
  },
- "maj": "2026-11-29T11:12:42Z"
+ "maj": "2026-11-30T17:13:16Z"
 }
