@@ -1,159 +1,5 @@
 {
  "matchs": {
-  "559616": {
-   "resume": "Brest (6e, 3 victoires de suite sans encaisser) reçoit le Paris FC (2e, 3 victoires de suite, Sinayoko meilleur buteur de L1 avec 9 buts). Peu d'absents côté Paris FC ; Brest a quelques doutes.",
-   "alerte": null,
-   "dom": {
-    "absents": [
-     "Raphaël Le Guen (blessé)",
-     "Brendan Chardonnet (reprise collective, encore court)",
-     "Kamory Doumbia (touché, incertain)",
-     "Kenny Lala (touché, incertain)"
-    ],
-    "compo": "Probable (4-2-3-1) : Selvik ; Zogbé, Tousart, Lloris, Locko ; Chotard, Magnetti ; Edjouma, Nonge, Baldé ; Ajorque",
-    "infos": [
-     "Entraîneur Julien Lachuer, 3 victoires de suite sans but encaissé",
-     "Ajorque meilleur buteur du club (5 buts)"
-    ]
-   },
-   "ext": {
-    "absents": [],
-    "compo": "Probable : Trapp ; Camara, Coppola, Chergui, Otavio ; Lopez, Lees-Melou ; Kebbal, Pagis, Koleosho ; Sinayoko",
-    "infos": [
-     "Aucune absence majeure signalée",
-     "Lees-Melou retrouve son ancien club",
-     "Entraîneur Liam Rosenior, 3 victoires de suite"
-    ]
-   },
-   "arbitre": null,
-   "lu_le": "2026-11-27"
-  },
-  "560658": {
-   "resume": "Forest (17e) reçoit un Chelsea (8e) en difficulté, battu 4-1 par Leeds. Plusieurs statuts d'absents sont contradictoires selon les sources (João Pedro, Gittens, Caicedo, Hudson-Odoi).",
-   "alerte": null,
-   "dom": {
-    "absents": [
-     "Nicolás Domínguez (muscle)",
-     "Nicolò Savona (genou)",
-     "Callum Hudson-Odoi (statut contradictoire)"
-    ],
-    "compo": "Probable (3-4-2-1) : Sels ; Cunha, Milenković, Murillo ; Muñoz, McAtee, Schlager ou Yates, Williams ; Ndoye, Gibbs-White ; Delap",
-    "infos": [
-     "Entraîneur Oliver Glasner, Forest 17e avec 9 points en 11 matchs",
-     "Peu de buts à domicile : 3 en 5 matchs",
-     "Delap affronte son ancien club"
-    ]
-   },
-   "ext": {
-    "absents": [
-     "João Pedro (cuisse, doute)",
-     "Reece James (genou)",
-     "Maxence Lacroix (ischios)",
-     "Jorrel Hato (dos)",
-     "Jamie Gittens (cheville, doute)",
-     "Moisés Caicedo (dos, doute)"
-    ],
-    "compo": "Probable (4-2-3-1) : Martínez ; Acheampong, Fofana, Colwill, Chavarría ; Lavia, Caicedo ou Henderson ; Rogers, Palmer, Neto ; Emegha",
-    "infos": [
-     "Xabi Alonso sous pression après 3 défaites sur 4 matchs",
-     "Chelsea a gagné 1-3 à Forest en mai 2026"
-    ]
-   },
-   "arbitre": {
-    "nom": "Andy Madley",
-    "profil": null
-   },
-   "lu_le": "2026-11-27"
-  },
-  "558825": {
-   "resume": "Excelsior (13e) reçoit Telstar (16e, place de barragiste). Excelsior a gagné à Feyenoord mais perdu 0-9 contre Twente à domicile ; Telstar est en difficulté en déplacement.",
-   "alerte": null,
-   "dom": {
-    "absents": [],
-    "compo": "Probable (4-3-3) : Van Gassel ; Meissen, Widell, Bos, Plug ; Yegoian, Naujoks, Hartjes ; Sliti, Domínguez, Thorsteinsson.",
-    "infos": [
-     "Entraîneur : Ruben den Uil.",
-     "Victoire 3-2 à Feyenoord au dernier match, mais deux défaites à domicile de suite (dont 0-9 contre Twente)."
-    ]
-   },
-   "ext": {
-    "absents": [
-     "R. Oudsten (milieu, incertain, source contradictoire)",
-     "J. Seedorf (attaquant, incertain, source contradictoire)"
-    ],
-    "compo": "Probable (4-2-3-1) : Koeman Jr. ; Peersman, Caschili, Soualhia, Valk ; Rossen, Ahmed ; Martha, Demircan, Owusu ; Brouwer.",
-    "infos": [
-     "Entraîneur : Henk Brugge, arrivé après le départ de Correia à Utrecht.",
-     "3 défaites sur les 5 derniers matchs, 1 seul point sur les 2 derniers déplacements."
-    ]
-   },
-   "arbitre": null,
-   "lu_le": "2026-11-28"
-  },
-  "558514": {
-   "resume": "La Lazio est leader, invaincue et a la meilleure défense, mais sans Taylor (blessé). Le Torino est 13e, en méforme, et on ne connaît aucun absent de son côté.",
-   "alerte": null,
-   "dom": {
-    "absents": [],
-    "compo": "3-5-2 probable : Perri ; Coco, Comuzzo, Cömert ; Vlasic, Mandragora, Cacciamani ; Adams, Simeone devant. Milieu pas fixé (Fortini/Fitz-Jim ou Aboukhlal/Gineitis).",
-    "infos": [
-     "13e avec 14 points, une seule victoire sur les 5 derniers matchs",
-     "Battu 1-0 à Naples lors de la dernière journée",
-     "Aucun blessé ou suspendu signalé dans la presse lue"
-    ]
-   },
-   "ext": {
-    "absents": [
-     "Taylor (blessure, petit œdème)",
-     "Sutalo (blessé, retour possible seulement en 2027)",
-     "Tavares (récupération, vise le derby du 13 décembre)",
-     "Marusic (en voie de guérison, attend le feu vert)"
-    ],
-    "compo": "4-3-3 probable : Mandas ; Floriani, Doekhi ou Leite, Provstgaard, Pedraza ; Frattesi, Belahyane, Dele-Bashiru ; Isaksen, Noslin, Zaccagni.",
-    "infos": [
-     "Leader avec 32 points, seule équipe invaincue, meilleure défense (9 buts encaissés)",
-     "Le capitaine Zaccagni revient dans le groupe",
-     "Vient de battre Lecce 3-0"
-    ]
-   },
-   "arbitre": {
-    "nom": "Chiffi",
-    "profil": null
-   },
-   "lu_le": "2026-11-28"
-  },
-  "559613": {
-   "resume": "Aucune info fiable et récente trouvée sur les absents ou la composition de ce match. Les recherches n'ont rien donné d'exploitable.",
-   "alerte": null,
-   "dom": {
-    "absents": [],
-    "compo": "",
-    "infos": []
-   },
-   "ext": {
-    "absents": [],
-    "compo": "",
-    "infos": []
-   },
-   "arbitre": null,
-   "lu_le": "2026-11-28"
-  },
-  "558819": {
-   "resume": "Aucune info fiable et récente trouvée sur les absents ou la composition de ce match. Les recherches n'ont rien donné d'exploitable.",
-   "alerte": null,
-   "dom": {
-    "absents": [],
-    "compo": "",
-    "infos": []
-   },
-   "ext": {
-    "absents": [],
-    "compo": "",
-    "infos": []
-   },
-   "arbitre": null,
-   "lu_le": "2026-11-28"
-  },
   "558517": {
    "resume": "Match de bas de tableau : Udinese est dernier (6 points) et n'a pas gagné à domicile depuis le début de saison. La Fiorentina, juste au-dessus de la zone rouge, vient de perdre 3-0 à Monza et n'a plus ses deux défenseurs Pongracic et Viery.",
    "alerte": "Davis (attaquant d'Udinese) est donné absent par plusieurs médias italiens, Zaniolo serait la pointe.",
@@ -325,7 +171,23 @@
     "profil": null
    },
    "lu_le": "2026-11-30"
+  },
+  "560670": {
+   "resume": "Aucune info fiable et récente trouvée pour ce match (les articles trouvés datent de matchs précédents). Rien à signaler pour le pari.",
+   "alerte": null,
+   "dom": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "ext": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "arbitre": null,
+   "lu_le": "2026-12-02"
   }
  },
- "maj": "2026-11-30T17:13:16Z"
+ "maj": "2026-12-02T18:13:52Z"
 }
