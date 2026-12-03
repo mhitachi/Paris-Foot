@@ -1,132 +1,5 @@
 {
  "matchs": {
-  "558517": {
-   "resume": "Match de bas de tableau : Udinese est dernier (6 points) et n'a pas gagné à domicile depuis le début de saison. La Fiorentina, juste au-dessus de la zone rouge, vient de perdre 3-0 à Monza et n'a plus ses deux défenseurs Pongracic et Viery.",
-   "alerte": "Davis (attaquant d'Udinese) est donné absent par plusieurs médias italiens, Zaniolo serait la pointe.",
-   "dom": {
-    "absents": [
-     "Davis (raison non précisée)",
-     "Bertola (raison non précisée)",
-     "Gueye (raison non précisée)",
-     "Ebosse (raison non précisée)",
-     "Palma et Piotrowski (doute)"
-    ],
-    "compo": "Probable 3-5-2 : Okoye ; Abankwah, Kabasele/Solet, Palma ; Vojvoda, Lovric, Karlstrom, Kamara ; Ekkelenkamp, Zaniolo. Les sources divergent.",
-    "infos": [
-     "Nouvel entraîneur Zanetti après le départ de Runjaic",
-     "Premier point de Zanetti à Bologne (nul)",
-     "Karlstrom est menacé de suspension (avertissements)",
-     "Cinq défaites à domicile d'affilée après le nul contre Côme"
-    ]
-   },
-   "ext": {
-    "absents": [
-     "Pongracic (raison non précisée)",
-     "Viery (raison non précisée)",
-     "Parisi (raison non précisée)"
-    ],
-    "compo": "Probable 4-3-3 : De Gea ; Jimenez, Dragusin, Ranieri, Joao Mario ; Ndour, Fagioli, Brescianini ; Mastantuono, Pellegrino, Njie.",
-    "infos": [
-     "Nouvel entraîneur Vanoli après le départ de Grosso",
-     "Défaite 3-0 à Monza au match précédent",
-     "Équipe mise au vert au Viola Park avant le match",
-     "Mastantuono attendu plus constant"
-    ]
-   },
-   "arbitre": {
-    "nom": "La Penna",
-    "profil": null
-   },
-   "lu_le": "2026-11-29"
-  },
-  "564761": {
-   "resume": "Valencia (17e, 12 pts) n'a pas gagné à domicile cette saison et récupère Gayà et Danjuma. Osasuna (14e, 15 pts) perd son défenseur Catena (suspendu).",
-   "alerte": null,
-   "dom": {
-    "absents": [
-     "Jesús Vázquez (blessé)",
-     "Sergi Canós (blessé, fin de rééquilibrage)",
-     "Diego López (blessé)",
-     "Foulquier (doute, sources contradictoires)",
-     "Guido Rodríguez (petit doute musculaire, convoqué)"
-    ],
-    "compo": "Dimitrievski ; Gayà, Copete, Tárrega, Maffeo ou Arnau Martínez ; Guido, Pepelu, Guerra, Rioja ; Danjuma ou Raba, Sadiq (probable, avant les infos sur Guido)",
-    "infos": [
-     "Gayà revient de suspension",
-     "Danjuma revient après une absence pour raisons personnelles",
-     "Entraîneur Aguirre, pas encore de victoire à domicile",
-     "Sept matchs à Mestalla sans victoire"
-    ]
-   },
-   "ext": {
-    "absents": [
-     "Catena (suspendu)",
-     "Aitor Fernández (blessé)",
-     "Bretones (blessé)",
-     "Yeboah (blessé)"
-    ],
-    "compo": "Herrera ; Rosier, Boyomo, Herrando, Diego Rico ; Moi Gómez, Moncayola ; Barja ou Moro, Aimar Oroz, Rubén García ; Budimir (probable)",
-    "infos": [
-     "Oroz et Rosier ont surmonté leurs doutes physiques",
-     "Herrando remplace Catena",
-     "Budimir à un but de ses 100 buts",
-     "Dernière victoire à l'extérieur en août"
-    ]
-   },
-   "arbitre": {
-    "nom": "Javier Alberola (VAR : Javier Iglesias)",
-    "profil": null
-   },
-   "lu_le": "2026-11-29"
-  },
-  "558824": {
-   "resume": "Aucune info récente fiable trouvée dans la presse pour ce match. Pas de donnée sur les absents ni la composition.",
-   "alerte": null,
-   "dom": {
-    "absents": [],
-    "compo": "",
-    "infos": []
-   },
-   "ext": {
-    "absents": [],
-    "compo": "",
-    "infos": []
-   },
-   "arbitre": null,
-   "lu_le": "2026-11-29"
-  },
-  "560657": {
-   "resume": "Aucune info récente fiable trouvée dans la presse pour ce match. Pas de donnée sur les absents ni la composition.",
-   "alerte": null,
-   "dom": {
-    "absents": [],
-    "compo": "",
-    "infos": []
-   },
-   "ext": {
-    "absents": [],
-    "compo": "",
-    "infos": []
-   },
-   "arbitre": null,
-   "lu_le": "2026-11-29"
-  },
-  "560660": {
-   "resume": "Aucune info récente fiable trouvée dans la presse pour ce match. Pas de donnée sur les absents ni la composition.",
-   "alerte": null,
-   "dom": {
-    "absents": [],
-    "compo": "",
-    "infos": []
-   },
-   "ext": {
-    "absents": [],
-    "compo": "",
-    "infos": []
-   },
-   "arbitre": null,
-   "lu_le": "2026-11-29"
-  },
   "558510": {
    "resume": "Le Milan (Amorim) vise une 4e victoire de suite mais a beaucoup d'absents, dont Modrić, Pavlović et Bartesaghi. Cagliari est en méforme (1 victoire, 5 défaites sur les 6 derniers matchs) ; les sources divergent sur les compos.",
    "alerte": null,
@@ -187,7 +60,23 @@
    },
    "arbitre": null,
    "lu_le": "2026-12-02"
+  },
+  "560662": {
+   "resume": "Aucune info fiable et récente trouvée dans la presse pour ce match. Vérifier les compositions officielles avant le coup d'envoi.",
+   "alerte": null,
+   "dom": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "ext": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "arbitre": null,
+   "lu_le": "2026-12-03"
   }
  },
- "maj": "2026-12-02T18:13:52Z"
+ "maj": "2026-12-03T17:13:06Z"
 }
