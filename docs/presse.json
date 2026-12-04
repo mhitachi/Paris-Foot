@@ -47,7 +47,39 @@
    },
    "arbitre": null,
    "lu_le": "2026-12-04"
+  },
+  "558502": {
+   "resume": "Roma 2e (33 pts, cinq victoires de suite, meilleure attaque d'Italie) contre un Bologna invaincu en six matchs mais peu solide à domicile. Roma privée de Pellegrini et Rensch, Malen incertain.",
+   "alerte": null,
+   "dom": {
+    "absents": [],
+    "compo": "3-4-3 : Skorupski ; Darmian, Casale, Theate ; Zortea, Ferguson, Pobega, Miranda ; Bernardeschi, Piccoli, Cambiaghi",
+    "infos": [
+     "Palladino a remplacé Tedesco",
+     "6 matchs sans défaite, 19 pts",
+     "Une seule victoire à domicile cette saison (Monza)",
+     "Miranda de retour"
+    ]
+   },
+   "ext": {
+    "absents": [
+     "Pellegrini (lésion musculaire cuisse)",
+     "Rensch (fléchisseur)",
+     "Malen (incertain, probablement sur le banc)"
+    ],
+    "compo": "3-4-2-1 : Svilar ; Mancini, Ndicka, Hermoso ; Lulli, Cristante, De Roon, Wesley ; Soulé, Dybala ; Castro",
+    "infos": [
+     "5 victoires de suite, 40 buts marqués, 11 encaissés",
+     "Peut passer devant la Lazio quelques heures",
+     "Derby contre la Lazio au prochain match"
+    ]
+   },
+   "arbitre": {
+    "nom": "Marcenaro",
+    "profil": null
+   },
+   "lu_le": "2026-12-04"
   }
  },
- "maj": "2026-12-04T16:12:51Z"
+ "maj": "2026-12-04T17:13:15Z"
 }
