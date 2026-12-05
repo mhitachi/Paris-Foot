@@ -79,7 +79,49 @@
     "profil": null
    },
    "lu_le": "2026-12-04"
+  },
+  "558508": {
+   "resume": "Napoli (Allegri) est privé de De Bruyne et Lobotka, et vient de faire 0-0 à Sassuolo. Lecce, 15e, a perdu 4 de ses 5 derniers matchs et n'a plus son latéral Veiga (suspendu).",
+   "alerte": "De Bruyne et Lobotka ne font pas partie des convoqués de Napoli.",
+   "dom": {
+    "absents": [
+     "De Bruyne (hors liste, raison non précisée)",
+     "Lobotka (raison non précisée)",
+     "Buongiorno (raison non précisée)",
+     "Meret (raison non précisée)",
+     "Alisson Santos (raison non précisée)",
+     "Vergara (raison non précisée)"
+    ],
+    "compo": "Milinkovic-Savic ; Spinazzola, Rrahmani, Beukema, Olivera (ou Di Lorenzo, de retour) ; McTominay, Gilmour, Anguissa ; Politano, Hojlund, Lang",
+    "infos": [
+     "Napoli est 8e ou 9e avec 19 points",
+     "Invaincu depuis 4 matchs, dernier match 0-0 à Sassuolo avec polémique sur un penalty non sifflé",
+     "A gagné 4 des 5 derniers duels contre Lecce"
+    ]
+   },
+   "ext": {
+    "absents": [
+     "Danilo Veiga (suspendu)",
+     "Tiago Gabriel (non convoqué, raison non précisée)",
+     "Gandelman (non convoqué selon une source, sur le banc selon une autre)",
+     "Ilic (indisponible)",
+     "Kaba (indisponible)",
+     "Pierotti (indisponible)",
+     "Fatah (doute, peu entraîné)"
+    ],
+    "compo": "Falcone ; Dembele, Gaspar, Siebert, Gallo ; Coulibaly, Ngom, Berisha ; N'Dri, Geubbels, Monteiro",
+    "infos": [
+     "Lecce est 15e avec 10 points, 13 buts marqués et 27 encaissés",
+     "Quatre défaites sur les cinq derniers matchs, dont 1-2 contre l'Atalanta",
+     "Le président a exprimé son mécontentement après cette défaite ; explication avec l'entraîneur Di Francesco"
+    ]
+   },
+   "arbitre": {
+    "nom": "Luca Zufferli",
+    "profil": null
+   },
+   "lu_le": "2026-12-05"
   }
  },
- "maj": "2026-12-04T17:13:15Z"
+ "maj": "2026-12-05T17:13:56Z"
 }
