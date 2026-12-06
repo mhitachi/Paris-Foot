@@ -171,7 +171,41 @@
     "profil": null
    },
    "lu_le": "2026-12-06"
+  },
+  "565880": {
+   "resume": "Aucune absence ni arbitre trouvés dans la presse pour ce match. Compositions probables seulement, à confirmer environ 1 h avant le coup d'envoi.",
+   "alerte": null,
+   "dom": {
+    "absents": [],
+    "compo": "Probable (4-2-3-1) : Kristof ; Günther, Rohr, Pinckert, Gyamerah ; Poręba, Keidel ; Krattenmacher, Onyeka, Petkov ; Mokwa",
+    "infos": []
+   },
+   "ext": {
+    "absents": [],
+    "compo": "Probable (3-4-2-1) : Seimen ; Mittelstädt, Hendriks, Jaquez ; Führich, Stiller, Prömel, Leweling ; Undav, El Khannouss ; Demirović",
+    "infos": [
+     "Seul précédent entre les deux équipes : victoire de Stuttgart 2-0"
+    ]
+   },
+   "arbitre": null,
+   "lu_le": "2026-12-06"
+  },
+  "558500": {
+   "resume": "Aucune information récente fiable trouvée sur les absents, la composition ou l'arbitre de ce match.",
+   "alerte": null,
+   "dom": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "ext": {
+    "absents": [],
+    "compo": "",
+    "infos": []
+   },
+   "arbitre": null,
+   "lu_le": "2026-12-06"
   }
  },
- "maj": "2026-12-06T10:13:03Z"
+ "maj": "2026-12-06T14:13:00Z"
 }
