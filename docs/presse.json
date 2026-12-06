@@ -1,21 +1,5 @@
 {
  "matchs": {
-  "560670": {
-   "resume": "Aucune info fiable et récente trouvée pour ce match (les articles trouvés datent de matchs précédents). Rien à signaler pour le pari.",
-   "alerte": null,
-   "dom": {
-    "absents": [],
-    "compo": "",
-    "infos": []
-   },
-   "ext": {
-    "absents": [],
-    "compo": "",
-    "infos": []
-   },
-   "arbitre": null,
-   "lu_le": "2026-12-02"
-  },
   "560662": {
    "resume": "Aucune info fiable et récente trouvée dans la presse pour ce match. Vérifier les compositions officielles avant le coup d'envoi.",
    "alerte": null,
@@ -121,7 +105,38 @@
     "profil": null
    },
    "lu_le": "2026-12-05"
+  },
+  "558499": {
+   "resume": "Le Genoa (11e) reçoit un Torino (13e) qui n'a pris qu'1 point sur les 15 derniers. Le Torino n'a plus marqué à Gênes depuis 2020.",
+   "alerte": null,
+   "dom": {
+    "absents": [
+     "Leo Ostigard (indisponible)",
+     "Lorenzo Colombo (ligament croisé, out la saison)",
+     "Tommaso Baldanzi (incertain)"
+    ],
+    "compo": "Probable 3-4-2-1 : Bijlow ; Marcandalli, Otoa/Ehizibue, Vásquez ; Frendrup, Traoré ; El Shaarawy, Messias ; Osmajic. Pas de compo officielle.",
+    "infos": [
+     "Battu 4-0 à l'Inter puis 1-0 en Coppa Italia en milieu de semaine",
+     "77 % des buts marqués en première mi-temps"
+    ]
+   },
+   "ext": {
+    "absents": [
+     "Alessio Cacciamani (cuisse)",
+     "Rafik Belghali (physique, peut-être sur le banc)",
+     "Ricardo Rodriguez (doute)",
+     "Ardian Ismajli (sources contradictoires)"
+    ],
+    "compo": "Probable 3-5-2 : Perri ; Coco, Comuzzo, Ismajli ; Vlasic, Mandragora, Casadei ; Adams, Simeone en attaque. Pas de compo officielle.",
+    "infos": [
+     "Battu 2-1 par la Lazio",
+     "Aucun but lors des 4 derniers déplacements à Gênes"
+    ]
+   },
+   "arbitre": null,
+   "lu_le": "2026-12-06"
   }
  },
- "maj": "2026-12-05T17:13:56Z"
+ "maj": "2026-12-06T09:13:23Z"
 }
