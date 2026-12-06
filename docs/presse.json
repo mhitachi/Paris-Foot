@@ -136,7 +136,42 @@
    },
    "arbitre": null,
    "lu_le": "2026-12-06"
+  },
+  "564768": {
+   "resume": "Osasuna (12e) reçoit un Elche en crise (18e, cinq matchs sans victoire, éliminé en Coupe à Cartagena). Elche est privé de Buonanotte (suspendu) et de plusieurs joueurs blessés.",
+   "alerte": null,
+   "dom": {
+    "absents": [
+     "Moi Gómez (gêne physique, forfait)"
+    ],
+    "compo": "Herrera ; Rosier, Boyomo, Catena, Rico ; Aimar, Moncayola, milieu à confirmer ; Rubén García, Budimir, Barja (probable, sources divergentes)",
+    "infos": [
+     "Nul 1-1 à Valence au dernier match",
+     "Budimir est le principal buteur",
+     "Enchaîne ensuite avec le Real Madrid"
+    ]
+   },
+   "ext": {
+    "absents": [
+     "Facundo Buonanotte (suspendu)",
+     "Rubén Sánchez (physique)",
+     "Adam Boayar (physique)",
+     "Yago de Santiago (physique)"
+    ],
+    "compo": "Dituro ; Sangaré, Redondo, Chust, Revivo ; Aguado ou Neto, Villar, Morcillo ; Cepeda, Fer Niño, Valera (probable)",
+    "infos": [
+     "Lemar incertain (lésion musculaire), Aguado de retour possible",
+     "Défaite 2-3 contre l'Atlético en Liga",
+     "10 de ses 11 points pris à l'extérieur",
+     "Entraîneur Anselmi très fragilisé"
+    ]
+   },
+   "arbitre": {
+    "nom": "Mateo Busquets",
+    "profil": null
+   },
+   "lu_le": "2026-12-06"
   }
  },
- "maj": "2026-12-06T09:13:23Z"
+ "maj": "2026-12-06T10:13:03Z"
 }
